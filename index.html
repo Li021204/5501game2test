@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><img src="./标题.png" alt="Which one is optimal for you？" class="title-image"></h1>
+        </header>
+        <div class="image-display">
+            <img id="displayImage" src="./酒图/游戏首页图片.jpg" alt="Default Image">
+            <p class="image-placeholder" style="display: none;">Image will appear here</p>
+        </div>
+        <div id="outputBox" class="output-box">
+            <p class="placeholder">Waiting for your input...</p>
+        </div>
+        <div class="button-row">
+            <div class="select-wrapper">
+                <button id="flavorBtn" class="rect-btn">Flavor</button>
+                <div id="flavorDropdown" class="dropdown-menu">
+                    <div class="dropdown-item" data-value="Sweet">Sweet</div>
+                    <div class="dropdown-item" data-value="sour">sour</div>
+                    <div class="dropdown-item" data-value="bitter">bitter</div>
+                    <div class="dropdown-item" data-value="spicy">spicy</div>
+                    <div class="dropdown-item" data-value="salty">salty</div>
+                    <div class="dropdown-item" data-value="other">other</div>
+                </div>
+            </div>
+            <div class="select-wrapper">
+                <button id="volBtn" class="rect-btn">Vol.</button>
+                <div id="volDropdown" class="dropdown-menu">
+                    <div class="dropdown-item" data-value="5%-15%">5%-15%</div>
+                    <div class="dropdown-item" data-value="15%-30%">15%-30%</div>
+                    <div class="dropdown-item" data-value="30%-45%">30%-45%</div>
+                </div>
+            </div>
+            <div class="select-wrapper">
+                <button id="goBtn" class="rect-btn">GO!</button>
+            </div>
+        </div>
+        <img src="./酒杯.png" alt="酒杯" class="wine-glass">
+    </div>
+    <div class="button-group">
+        <button id="homeBtn" class="home-btn">Reset</button>
+        <button id="backToHomeBtn" class="home-btn">Back to homepage</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
